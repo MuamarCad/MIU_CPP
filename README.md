@@ -24,6 +24,8 @@ MIU_CPP/
 │   ├── 04_01_loops-continued/
 │   ├── 04_02_sequences-continued/
 │   └── 04_03_nested_loops/
+├── 05_bitwise_operations/
+├── 06_digits_in_a_number/
 └── README.md
 ```
 ---
